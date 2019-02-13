@@ -1,3 +1,3 @@
 ## Main Flow
 
-![Main flow](Game-flow.png)
+![Main flow](images/Game-flow.png)
