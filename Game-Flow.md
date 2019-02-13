@@ -1,4 +1,4 @@
 ## Main Flow
 
-![](Game-flow.png)
+![](![Main flow](Game-flow.png))
 
