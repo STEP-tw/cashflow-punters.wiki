@@ -29,3 +29,11 @@
 # Charity
 
 ![Charity flow chart](images/game_flow/charity-game-flow.png)
+
+# Downsize
+
+![Downsize flow chart](images/game_flow/downsize-game-flow.png)
+
+# Deals
+
+![Deals flow chart](images/game_flow/deal-game-flow.png)
