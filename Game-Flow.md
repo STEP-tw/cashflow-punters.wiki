@@ -17,3 +17,7 @@
 # Market
 
 ![Market flow chart](images/game_flow/market-game-flow.png)
+
+# Baby
+
+![Baby flow chart](images/game_flow/baby-game-flow.png)
