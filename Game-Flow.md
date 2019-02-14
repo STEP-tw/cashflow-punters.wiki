@@ -1,4 +1,4 @@
-<p style="position: fixed; bottom:10px;">hi</p>
+<p style="position:fixed">hi</p>
 # Index for Game Flow :
 
 * [Main flow](https://github.com/STEP-tw/cashflow-punters/wiki/Game-Flow#main-flow)
