@@ -18,6 +18,10 @@
 
 ![Market flow chart](images/game_flow/market-game-flow.png)
 
+# Half or double the Stocks
+
+![half or double stocks flow chart](images/game_flow/half/double-stocks-game-flow.png)
+
 # Baby
 
 ![Baby flow chart](images/game_flow/baby-game-flow.png)
