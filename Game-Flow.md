@@ -25,3 +25,7 @@
 # Doodad
 
 ![Doodad flow chart](images/game_flow/doodad-game-flow.png)
+
+# Charity
+
+![Charity flow chart](images/game_flow/charity-game-flow.png)
