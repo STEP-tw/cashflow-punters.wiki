@@ -1,67 +1,69 @@
 # Index for Game Flow :
 
-* [Main flow](https://github.com/STEP-tw/cashflow-punters/wiki/Game-Flow#main-flow)
-* [Setup game](https://github.com/STEP-tw/cashflow-punters/wiki/Game-Flow#setup-game)
-* [Payday](https://github.com/STEP-tw/cashflow-punters/wiki/Game-Flow#payday)
-* [Bankruptcy](https://github.com/STEP-tw/cashflow-punters/wiki/Game-Flow#bankruptcy)
-* [Market](https://github.com/STEP-tw/cashflow-punters/wiki/Game-Flow#market)
-* [Half or double the Stocks](https://github.com/STEP-tw/cashflow-punters/wiki/Game-Flow#half-or-double-the-stocks)
-* [Baby](https://github.com/STEP-tw/cashflow-punters/wiki/Game-Flow#baby)
-* [Doodad](https://github.com/STEP-tw/cashflow-punters/wiki/Game-Flow#doodad)
-* [Charity](https://github.com/STEP-tw/cashflow-punters/wiki/Game-Flow#charity)
-* [Downsize](https://github.com/STEP-tw/cashflow-punters/wiki/Game-Flow#downsize)
-* [Deals](https://github.com/STEP-tw/cashflow-punters/wiki/Game-Flow#deals)
-* [Next Player](https://github.com/STEP-tw/cashflow-punters/wiki/Game-Flow#next-player)
-* [Loan](https://github.com/STEP-tw/cashflow-punters/wiki/Game-Flow#loan)
+1. [Main flow](https://github.com/STEP-tw/cashflow-punters/wiki/Game-Flow#main-flow)
+2. [Setup game](https://github.com/STEP-tw/cashflow-punters/wiki/Game-Flow#setup-game)
+3. [Payday](https://github.com/STEP-tw/cashflow-punters/wiki/Game-Flow#payday)
+4. [Bankruptcy](https://github.com/STEP-tw/cashflow-punters/wiki/Game-Flow#bankruptcy)
+5. [Market](https://github.com/STEP-tw/cashflow-punters/wiki/Game-Flow#market)
+6. [Half or double the Stocks](https://github.com/STEP-tw/cashflow-punters/wiki/Game-Flow#half-or-double-the-stocks)
+7. [Baby](https://github.com/STEP-tw/cashflow-punters/wiki/Game-Flow#baby)
+8. [Doodad](https://github.com/STEP-tw/cashflow-punters/wiki/Game-Flow#doodad)
+9. [Charity](https://github.com/STEP-tw/cashflow-punters/wiki/Game-Flow#charity)
+10. [Downsize](https://github.com/STEP-tw/cashflow-punters/wiki/Game-Flow#downsize)
+11. [Deals](https://github.com/STEP-tw/cashflow-punters/wiki/Game-Flow#deals)
+12. [Next Player](https://github.com/STEP-tw/cashflow-punters/wiki/Game-Flow#next-player)
+13. [Loan](https://github.com/STEP-tw/cashflow-punters/wiki/Game-Flow#loan)
 
-# Main Flow
+# Flow charts
+
+## 1. Main Flow
 
 ![Main flow](images/game_flow/game-flow.png)
 
-# Setup Game
+## 2. Setup Game
 
 ![Setup flow chart](images/game_flow/setup-game-flow.png)
 
-# Payday 
+## 3. Payday
 
 ![Payday Flow Chart](images/game_flow/payday-game-flow.png)
 
-# Bankruptcy
+## 4. Bankruptcy
 
 ![Bankruptcy flow chart](images/game_flow/bankruptcy-game-flow.png)
 
-# Market
+## 5. Market
 
 ![Market flow chart](images/game_flow/market-game-flow.png)
 
-# Half or double the Stocks
+## 6. Half or double the Stocks
 
 ![half or double stocks flow chart](images/game_flow/half-double-stock-game-flow.png)
 
-# Baby
+## 7. Baby
 
 ![Baby flow chart](images/game_flow/baby-game-flow.png)
 
-# Doodad
+## 8. Doodad
 
 ![Doodad flow chart](images/game_flow/doodad-game-flow.png)
 
-# Charity
+## 9. Charity
 
 ![Charity flow chart](images/game_flow/charity-game-flow.png)
 
-# Downsize
+## 10. Downsize
 
 ![Downsize flow chart](images/game_flow/downsize-game-flow.png)
 
-# Deals
+## 11. Deals
 
 ![Deals flow chart](images/game_flow/deal-game-flow.png)
 
-# Next Player
+## 12. Next Player
 
 ![next player flow chart](images/game_flow/next-player-game-flow.png)
 
-# Loan
+## 13. Loan
 
 ![Loan flow chart](images/game_flow/loan-game-flow.png)
