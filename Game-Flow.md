@@ -1,3 +1,7 @@
+# Index for Game Flow :
+
+[[Main flow](https://github.com/STEP-tw/cashflow-punters/wiki/Game-Flow#main-flow)](main flow)
+
 # Main Flow
 
 ![Main flow](images/game_flow/game-flow.png)
