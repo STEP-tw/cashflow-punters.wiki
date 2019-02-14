@@ -10,6 +10,10 @@
 
 ![payday flow](images/user_journey/payday-user-journey.png)
 
+## Bankruptcy
+
+![Bankruptcy flow](images/user_journey/check-bankruptcy-user-journey.png)
+
 ## Deal
 
 ![Deal flow](images/user_journey/deal-user-journey.png)
@@ -37,3 +41,11 @@
 ## Downsized
 
 ![Downsized flow](images/user_journey/downsize-user-journey.png)
+
+## Pay off debt
+
+![pay off debt flow](images/user_journey/pay-off-debt-user-journey.png)
+
+## Take loan
+
+![take loan flow](images/user_journey/take-out-loan-user-journey.png)
