@@ -1,18 +1,18 @@
 #Index for User Journey
 
-*[Main Flow](https://github.com/STEP-tw/cashflow-punters/wiki/User-Journey#main-flow)
-*[Wait for my turn or event](https://github.com/STEP-tw/cashflow-punters/wiki/User-Journey#wait-for-my-turn-or-event)
-*[Payday](https://github.com/STEP-tw/cashflow-punters/wiki/User-Journey#payday)
-*[Bankruptcy](https://github.com/STEP-tw/cashflow-punters/wiki/User-Journey#bankruptcy)
-*[Deal](https://github.com/STEP-tw/cashflow-punters/wiki/User-Journey#deal)
-*[Doodad](https://github.com/STEP-tw/cashflow-punters/wiki/User-Journey#doodad)
-*[Market](https://github.com/STEP-tw/cashflow-punters/wiki/User-Journey#market)
-*[half/double the stocks](https://github.com/STEP-tw/cashflow-punters/wiki/User-Journey#halfdouble-the-stocks)
-*[Charity](https://github.com/STEP-tw/cashflow-punters/wiki/User-Journey#charity)
-*[Baby](https://github.com/STEP-tw/cashflow-punters/wiki/User-Journey#baby)
-*[Downsized](https://github.com/STEP-tw/cashflow-punters/wiki/User-Journey#downsized)
-*[Pay off debt](https://github.com/STEP-tw/cashflow-punters/wiki/User-Journey#downsized)
-*[Take loan](https://github.com/STEP-tw/cashflow-punters/wiki/User-Journey#take-loan)
+* [Main Flow](https://github.com/STEP-tw/cashflow-punters/wiki/User-Journey#main-flow)
+* [Wait for my turn or event](https://github.com/STEP-tw/cashflow-punters/wiki/User-Journey#wait-for-my-turn-or-event)
+* [Payday](https://github.com/STEP-tw/cashflow-punters/wiki/User-Journey#payday)
+* [Bankruptcy](https://github.com/STEP-tw/cashflow-punters/wiki/User-Journey#bankruptcy)
+* [Deal](https://github.com/STEP-tw/cashflow-punters/wiki/User-Journey#deal)
+* [Doodad](https://github.com/STEP-tw/cashflow-punters/wiki/User-Journey#doodad)
+* [Market](https://github.com/STEP-tw/cashflow-punters/wiki/User-Journey#market)
+* [half/double the stocks](https://github.com/STEP-tw/cashflow-punters/wiki/User-Journey#halfdouble-the-stocks)
+* [Charity](https://github.com/STEP-tw/cashflow-punters/wiki/User-Journey#charity)
+* [Baby](https://github.com/STEP-tw/cashflow-punters/wiki/User-Journey#baby)
+* [Downsized](https://github.com/STEP-tw/cashflow-punters/wiki/User-Journey#downsized)
+* [Pay off debt](https://github.com/STEP-tw/cashflow-punters/wiki/User-Journey#downsized)
+* [Take loan](https://github.com/STEP-tw/cashflow-punters/wiki/User-Journey#take-loan)
 
 
 ## Main Flow
