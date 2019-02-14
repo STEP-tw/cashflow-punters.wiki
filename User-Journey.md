@@ -26,6 +26,14 @@
 
 ![half/double the stocks flow](images/user_journey/half_double-stock-user-journey.png)
 
-## 
+## Charity
 
-![flow](images/user_journey/-user-journey.png)
+![charity flow](images/user_journey/charity-user-journey.png)
+
+## Baby
+
+![Baby flow](images/user_journey/baby-user-journey.png)
+
+## Downsized
+
+![Downsized flow](images/user_journey/downsize-user-journey.png)
