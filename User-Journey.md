@@ -15,6 +15,8 @@
 * [Take loan](https://github.com/STEP-tw/cashflow-punters/wiki/User-Journey#take-loan)
 
 
+#Flow Charts
+
 ## Main Flow
 
 ![main flow](images/user_journey/user-journey.png)
