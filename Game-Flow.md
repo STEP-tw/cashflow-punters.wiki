@@ -1,3 +1,4 @@
+<img style="float: right;" src="whatever.jpg">
 # Index for Game Flow :
 
 * [Main flow](https://github.com/STEP-tw/cashflow-punters/wiki/Game-Flow#main-flow)
