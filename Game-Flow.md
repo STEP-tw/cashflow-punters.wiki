@@ -1,6 +1,6 @@
 # Index for Game Flow :
 
-[[Main flow](https://github.com/STEP-tw/cashflow-punters/wiki/Game-Flow#main-flow)](main flow)
+[main flow](https://github.com/STEP-tw/cashflow-punters/wiki/Game-Flow#main-flow)
 
 # Main Flow
 
