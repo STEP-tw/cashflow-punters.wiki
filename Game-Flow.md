@@ -37,3 +37,7 @@
 # Deals
 
 ![Deals flow chart](images/game_flow/deal-game-flow.png)
+
+# Next Player
+
+![next player flow chart](images/game_flow/next-player-game-flow.png)
