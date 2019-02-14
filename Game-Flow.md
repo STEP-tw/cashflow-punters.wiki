@@ -41,3 +41,7 @@
 # Next Player
 
 ![next player flow chart](images/game_flow/next-player-game-flow.png)
+
+# Loan
+
+![Loan flow chart](images/game_flow/loan-game-flow.png)
