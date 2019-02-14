@@ -1,4 +1,4 @@
-#Index for User Journey
+# Index for User Journey
 
 * [Main Flow](https://github.com/STEP-tw/cashflow-punters/wiki/User-Journey#main-flow)
 * [Wait for my turn or event](https://github.com/STEP-tw/cashflow-punters/wiki/User-Journey#wait-for-my-turn-or-event)
