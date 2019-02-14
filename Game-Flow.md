@@ -20,7 +20,7 @@
 
 # Half or double the Stocks
 
-![half or double stocks flow chart](images/game_flow/half/double-stocks-game-flow.png)
+![half or double stocks flow chart](images/game_flow/half_double-stock-game-flow.png)
 
 # Baby
 
