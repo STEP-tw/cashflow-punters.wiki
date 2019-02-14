@@ -21,3 +21,7 @@
 # Baby
 
 ![Baby flow chart](images/game_flow/baby-game-flow.png)
+
+# Doodad
+
+![Doodad flow chart](images/game_flow/doodad-game-flow.png)
