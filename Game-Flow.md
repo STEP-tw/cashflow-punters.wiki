@@ -1,10 +1,10 @@
 # Main Flow
 
-![Main flow](images/game_flow/Game-flow.png)
+![Main flow](images/game_flow/game-flow.png)
 
 # Setup Game
 
-![Setup flow chart](images/game_flow/Setup-game-flow.png)
+![Setup flow chart](images/game_flow/setup-game-flow.png)
 
 # Payday 
 
