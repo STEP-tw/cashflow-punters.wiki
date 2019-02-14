@@ -1,1 +1,0 @@
-[Main flow](https://github.com/STEP-tw/cashflow-punters/wiki/Game-Flow#main-flow)
