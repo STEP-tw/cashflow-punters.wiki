@@ -44,7 +44,7 @@
 
 ## Pay off debt
 
-![pay off debt](images/user_journey/.png)
+![pay off debt](images/user_journey/pay-off-debt-user-journey.png)
 
 ## Take loan
 
