@@ -67,3 +67,7 @@
 ## 13.Take loan
 
 ![take loan flow](images/user_journey/take-out-loan-user-journey.png)
+
+## 14.Win
+
+![win flow](images/user_journey/win-user-journey.png)
