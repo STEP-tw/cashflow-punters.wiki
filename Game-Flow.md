@@ -13,6 +13,7 @@
 11. [Deals](https://github.com/STEP-tw/cashflow-punters/wiki/Game-Flow#deals)
 12. [Next Player](https://github.com/STEP-tw/cashflow-punters/wiki/Game-Flow#next-player)
 13. [Loan](https://github.com/STEP-tw/cashflow-punters/wiki/Game-Flow#loan)
+14. [Win](https://github.com/STEP-tw/cashflow-punters/wiki/Game-Flow#win)
 
 # Flow charts
 
@@ -67,3 +68,7 @@
 ## 13. Loan
 
 ![Loan flow chart](images/game_flow/loan-game-flow.png)
+
+## 14. Win
+
+![Win](images/game_flow/win-game-flow.png)
